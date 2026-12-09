@@ -1,7 +1,7 @@
 """BM25 en mémoire, pour la recherche par mots-clés.
 
 La recherche vectorielle rate ce qui ne se paraphrase pas : un numéro d'article
-(L133-3), un nom de produit, un code d'erreur. BM25 les retrouve à coup sûr.
+(GA-10442), une norme (EN 9100), un code d'erreur. BM25 les retrouve à coup sûr.
 """
 
 import math

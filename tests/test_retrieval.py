@@ -3,13 +3,13 @@ from falakdocs.retrieval import rrf
 
 
 def test_tokens_fold_accents_and_drop_stopwords():
-    assert tokens("Les Réserves écrites de l'article L133-3") == ["reserves", "ecrites",
-                                                                  "article", "l133"]
+    assert tokens("Les Pièces Rebutées de la référence GA-10442") == ["pieces", "rebutees",
+                                                                       "reference", "ga", "10442"]
 
 
 def test_bm25_finds_exact_references():
-    bm = BM25(["délais de livraison", "article L133-3 du code de commerce", "mutuelle"])
-    assert bm.top("que dit L133-3 ?", 1)[0][0] == 1
+    bm = BM25(["délais de livraison", "masque FFP3 pour le ponçage", "mutuelle"])
+    assert bm.top("quel masque FFP3 ?", 1)[0][0] == 1
 
 
 def test_rrf_rewards_agreement():
@@ -18,10 +18,10 @@ def test_rrf_rewards_agreement():
 
 
 def test_hybrid_search_on_corpus(assistant):
-    hits = assistant.retrieve("Combien de jours pour confirmer des réserves sur une avarie ?")
-    assert hits[0].chunk.source == "conditions-generales-transport.md"
+    hits = assistant.retrieve("Qui décide de rebuter une pièce non conforme ?")
+    assert hits[0].chunk.source == "procedure-non-conformites.md"
 
 
 def test_keyword_only_match(assistant):
-    hits = assistant.retrieve("B100")
-    assert hits and hits[0].chunk.source == "rapport-rse-2025.html"
+    hits = assistant.retrieve("EBITDA")
+    assert hits and hits[0].chunk.source == "rapport-financier-s1-2026.html"

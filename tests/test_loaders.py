@@ -4,17 +4,17 @@ from .conftest import CORPUS
 
 
 def test_markdown_title_and_text():
-    doc = load(CORPUS / "conditions-generales-transport.md")
-    assert doc.title == "Conditions générales de transport"
-    assert "L133-3" in doc.pages[0].text
+    doc = load(CORPUS / "procedure-non-conformites.md")
+    assert doc.title == "Procédure de traitement des non-conformités"
+    assert "EN 9100" in doc.pages[0].text
 
 
 def test_html_drops_navigation_and_keeps_headings():
-    doc = load(CORPUS / "rapport-rse-2025.html")
+    doc = load(CORPUS / "rapport-financier-s1-2026.html")
     text = doc.pages[0].text
-    assert doc.title.startswith("Rapport RSE 2025")
-    assert "## Flotte" in text
-    assert "Accueil | Contact" not in text
+    assert doc.title.startswith("Rapport financier semestriel 2026")
+    assert "## Rentabilité" in text
+    assert "Accueil | Investisseurs" not in text
 
 
 def test_pdf_keeps_page_numbers():

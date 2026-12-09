@@ -12,9 +12,9 @@ def test_unrelated_question_does_not_reach_the_model(assistant):
 
 
 def test_reingesting_a_source_replaces_its_passages(assistant):
-    before = assistant.index.sources()["guide-accueil-salarie.md"]
-    assistant.ingest(ROOT / "corpus" / "guide-accueil-salarie.md")
-    assert assistant.index.sources()["guide-accueil-salarie.md"] == before
+    before = assistant.index.sources()["securite-atelier.md"]
+    assistant.ingest(ROOT / "corpus" / "securite-atelier.md")
+    assert assistant.index.sources()["securite-atelier.md"] == before
 
 
 def test_retrieval_quality_floor(assistant):

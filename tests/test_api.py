@@ -9,8 +9,8 @@ def test_ask_returns_answer_and_citations(assistant):
     with TestClient(app) as c:
         assert c.post("/v1/ask", json={"question": "mutuelle"}).status_code == 401
         r = c.post("/v1/ask", headers={"X-API-Key": "k"},
-                   json={"question": "Quelle est la part de B100 dans le carburant ?"})
+                   json={"question": "Quelle est la marge d'EBITDA du semestre ?"})
     data = r.json()
     assert r.status_code == 200
-    assert data["citations"][0]["source"] == "rapport-rse-2025.html"
+    assert data["citations"][0]["source"] == "rapport-financier-s1-2026.html"
     assert data["retrieved"]

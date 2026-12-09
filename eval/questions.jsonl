@@ -1,14 +1,15 @@
-{"question": "Sous combien de jours faut-il confirmer des réserves après une avarie ?", "source": "conditions-generales-transport.md", "must_include": ["3 jours"]}
-{"question": "Quelle est l'indemnisation maximale par colis en messagerie ?", "source": "conditions-generales-transport.md", "must_include": ["750"]}
-{"question": "Quel est le délai de livraison pour la Corse ?", "source": "conditions-generales-transport.md", "must_include": ["J+4"]}
-{"question": "Quelle vitesse maximale pour un chariot élévateur dans l'entrepôt ?", "source": "procedure-securite-entrepot.md", "must_include": ["6 km/h"]}
-{"question": "Quels équipements de protection sont obligatoires sur les quais ?", "source": "procedure-securite-entrepot.md", "must_include": ["chaussures"]}
-{"question": "Que faire en cas de fuite d'un produit dangereux ?", "source": "procedure-securite-entrepot.md", "must_include": ["absorbant"]}
-{"question": "À quelle heure ouvre le restaurant d'entreprise ?", "source": "guide-accueil-salarie.md", "must_include": ["11 h 30"]}
-{"question": "Que faire si je perds mon badge ?", "source": "guide-accueil-salarie.md", "must_include": ["accueil"]}
+{"question": "Que faire d'une pièce suspecte détectée en production ?", "source": "procedure-non-conformites.md", "must_include": ["zone rouge"]}
+{"question": "Qui décide de retoucher ou de rebuter une pièce non conforme ?", "source": "procedure-non-conformites.md", "must_include": ["revue"]}
+{"question": "Quand faut-il lancer une analyse 8D ?", "source": "procedure-non-conformites.md", "must_include": ["trois fois"]}
+{"question": "Quel masque porter pour poncer de la fibre de carbone ?", "source": "securite-atelier.md", "must_include": ["FFP3"]}
+{"question": "Comment nettoyer la peau après un contact avec de la résine époxy ?", "source": "securite-atelier.md", "must_include": ["savon"]}
+{"question": "Que faut-il faire avant d'intervenir dans la zone de travail d'une machine ?", "source": "securite-atelier.md", "must_include": ["consign"]}
+{"question": "Qui doit approuver un achat de 20 000 euros ?", "source": "politique-achats-tresorerie.md", "must_include": ["directeur de site"]}
+{"question": "Sous quel délai les fournisseurs sont-ils payés ?", "source": "politique-achats-tresorerie.md", "must_include": ["45 jours"]}
+{"question": "Quelle part des ventes en dollars des douze prochains mois doit être couverte ?", "source": "politique-achats-tresorerie.md", "must_include": ["70"]}
 {"question": "Combien de caractères doit faire un mot de passe ?", "source": "charte-informatique.pdf", "must_include": ["12"]}
 {"question": "Puis-je utiliser une clé USB personnelle sur mon poste ?", "source": "charte-informatique.pdf", "must_include": ["interdit"]}
-{"question": "Quelle part du carburant consommé est du B100 ?", "source": "rapport-rse-2025.html", "must_include": ["18"]}
-{"question": "Combien de véhicules sont aux normes Euro VI ?", "source": "rapport-rse-2025.html", "must_include": ["92"]}
-{"question": "Quel est le cours de l'action Delorme en bourse ?", "source": null}
+{"question": "Quelle est la marge d'EBITDA du premier semestre 2026 ?", "source": "rapport-financier-s1-2026.html", "must_include": ["11,4"]}
+{"question": "À quel cours moyen les ventes en dollars sont-elles couvertes ?", "source": "rapport-financier-s1-2026.html", "must_include": ["1,09"]}
+{"question": "Quel est le cours de l'action Garonne Aérostructures en bourse ?", "source": null}
 {"question": "Qui a gagné la Coupe du monde de football 2018 ?", "source": null}
